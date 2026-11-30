@@ -1,4 +1,4 @@
-# Assignment 02 · 3D Motion Data Post-Processing
+# Assignment 03 · 3D Motion Data Post-Processing
 
 인공지능과머신러닝 01분반 · 예술공학부 20236157 강신지
 
