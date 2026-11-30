@@ -1,1 +1,1 @@
-# -Assignment-3-_3D_MotionData_PostProcessing
+# -Assignment3_3D_MotionData_PostProcessing
